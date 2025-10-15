@@ -1,0 +1,157 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "sku": "LEN-001",
+      "name": "Laptop Lenovo IdeaPad 3",
+      "brand": "Lenovo",
+      "category": "Computadores",
+      "price": 2599000,
+      "quantity": 10,
+      "isActive": true,
+      "imageUrl": "https://i5.walmartimages.com/seo/Lenovo-Ideapad-3-14-FHD-PC-Laptop-Intel-Core-i5-1035G1-8GB-RAM-512GB-SSD-Windows-10-Platinum-Grey-81WD00U9US_9317fa66-4c9e-428b-a5af-3a5fa4bf83e4.671500b5675cb39cf9cd175540acd0d2.jpeg",
+      "createdAt": "2025-10-13T09:00:00Z"
+    },
+    {
+      "id": 3,
+      "sku": "LG-003",
+      "name": "Monitor LG UltraGear 27'' 166Hz",
+      "brand": "LG",
+      "category": "Monitores",
+      "price": 1249000,
+      "quantity": 6,
+      "isActive": true,
+      "imageUrl": "https://www.lg.com/cac/images/monitores/features/mnt-ultragear-27gr75q-01-1-lg-ultragear-mobile.jpg",
+      "createdAt": "2025-10-13T09:10:00Z"
+    },
+    {
+      "id": 4,
+      "sku": "LOG-004",
+      "name": "Teclado inalámbrico Logitech K380",
+      "brand": "Logitech",
+      "category": "Periféricos",
+      "price": 179000,
+      "quantity": 15,
+      "isActive": true,
+      "imageUrl": "https://exitocol.vtexassets.com/arquivos/ids/5759134/teclado-bluetooth-multi-dispositivos-logitech-k380-negro.jpg?v=637480897937570000",
+      "createdAt": "2025-10-13T09:15:00Z"
+    },
+    {
+      "id": 5,
+      "sku": "SON-005",
+      "name": "Auriculares ",
+      "brand": "Sony",
+      "category": "Audio",
+      "price": 279000,
+      "quantity": 12,
+      "isActive": true,
+      "imageUrl": "https://oechsle.vteximg.com.br/arquivos/ids/20196434/2167852jpg.jpg?v=638699808991170000",
+      "createdAt": "2025-10-13T09:20:00Z"
+    },
+    {
+      "id": 6,
+      "sku": "KIN-006",
+      "name": "Disco SSD Kingston 480GB",
+      "brand": "Kingston",
+      "category": "Almacenamiento",
+      "price": 199000,
+      "quantity": 20,
+      "isActive": true,
+      "imageUrl": "https://digitalstore.com.co/wp-content/uploads/2020/05/Digital-Store-ESTADO-SOLIDO-480-GB-KINGSTON-SATA-3-centro-comercial-monterrey.jpg",
+      "createdAt": "2025-10-13T09:25:00Z"
+    },
+    {
+      "id": 8,
+      "sku": "AMA-008",
+      "name": "Smartwatch Amazfit Bip 3 Pro",
+      "brand": "Amazfit",
+      "category": "Wearables",
+      "price": 349000,
+      "quantity": 18,
+      "isActive": true,
+      "imageUrl": "https://exitocol.vteximg.com.br/arquivos/ids/22760923/reloj-inteligente-amazfit-bip-3-pro-cream.jpg?v=638506353736500000",
+      "createdAt": "2025-10-13T09:35:00Z"
+    },
+    {
+      "id": 9,
+      "sku": "SAM-009",
+      "name": "Smartphone Samsung Galaxy S23",
+      "brand": "Samsung",
+      "category": "Smartphones",
+      "price": 3499000,
+      "quantity": 12,
+      "isActive": true,
+      "imageUrl": "https://exitocol.vtexassets.com/arquivos/ids/24503793/Celular-SAMSUNG-S23-Ultra-256-GB-Verde-3345881_a.jpg?v=638614858333430000",
+      "createdAt": "2025-10-13T09:40:00Z"
+    },
+    {
+      "id": 10,
+      "sku": "DELL-010",
+      "name": "Laptop Dell Inspiron 15",
+      "brand": "Dell",
+      "category": "Computadores",
+      "price": 2999000,
+      "quantity": 7,
+      "isActive": true,
+      "imageUrl": "https://media.falabella.com/falabellaCO/123352215_01/w=1500,h=1500,fit=pad",
+      "createdAt": "2025-10-13T09:45:00Z"
+    },
+    {
+      "id": 9,
+      "sku": "SAMSUNG-009",
+      "name": "Smartphone Samsung Galaxy S21",
+      "brand": "Samsung",
+      "category": "Smartphones",
+      "price": 3499000,
+      "quantity": 8,
+      "isActive": true,
+      "imageUrl": "https://exitocol.vtexassets.com/arquivos/ids/24428384/celular-samsung-galaxy-s21-5g-256gb-phantom-gray-refurbi-reacondicionado.jpg?v=638608926451900000",
+      "createdAt": "2025-10-14T10:00:00Z"
+    },
+    {
+      "id": 10,
+      "sku": "BOSE-010",
+      "name": "Auriculares Bose QuietComfort 35 II",
+      "brand": "Bose",
+      "category": "Audio",
+      "price": 1299000,
+      "quantity": 20,
+      "isActive": true,
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8ghP7ofw9tqE8WUhK6bx2Dt-zFilaJfgezA&s",
+      "createdAt": "2025-10-14T10:05:00Z"
+    },
+    {
+      "id": 11,
+      "sku": "SONY-011",
+      "name": "Cámara Sony Alpha 7 III",
+      "brand": "Sony",
+      "category": "Cámaras",
+      "price": 2499000,
+      "quantity": 5,
+      "isActive": true,
+      "imageUrl": "https://eoatecnologia.com/cdn/shop/files/Disenosintitulo-2025-05-10T175813.871.png?v=1746917907",
+      "createdAt": "2025-10-14T10:10:00Z"
+    },
+    {
+      "id": 12,
+      "sku": "APPLE-012",
+      "name": "MacBook Pro 13\" M1",
+      "brand": "Apple",
+      "category": "Computadores",
+      "price": 4999000,
+      "quantity": 3,
+      "isActive": true,
+      "imageUrl": "https://mac-center.com/cdn/shop/files/MacBook_Pro_13_in_Space_Gray_PDP_Image_Position-2_MXLA_8b6fbfd9-029c-4818-83b2-20eb8565280c.jpg?v=1700304886&width=1445",
+      "createdAt": "2025-10-14T10:15:00Z"
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "1234",
+      "role": "admin",
+      "createdAt": "2025-10-14"
+    }
+  ]
+}
